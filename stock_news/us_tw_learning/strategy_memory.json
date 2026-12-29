@@ -1,6 +1,27 @@
 	{
-  "themeWeights": {},
-  "triggerWeights": {},
-  "updatedAt": "2026/12/28 18:31:01 TPE",
-  "sampleSize": 0
+  "themeWeights": {
+    "CPO / 光通訊": 2,
+    "資料中心電力 / 液冷": 3,
+    "ASIC / 矽智財": 0,
+    "先進封裝 / CoWoS": -0.5,
+    "PCB / 載板": 1,
+    "AI Server / 伺服器": -1,
+    "AI Network / Switch": 1,
+    "PCB / CCL": 1
+  },
+  "triggerWeights": {
+    "AAOI": 2,
+    "AVGO": 4,
+    "NVDA": 6.5,
+    "VRT": 3,
+    "GOOGL": 0.5,
+    "TSM": -0.5,
+    "AMD": -1.5,
+    "AMZN": -1.5,
+    "MSFT": 1.5,
+    "SMCI": 1,
+    "META": -0.5
+  },
+  "updatedAt": "2026/12/29 18:31:04 TPE",
+  "sampleSize": 14
 }
