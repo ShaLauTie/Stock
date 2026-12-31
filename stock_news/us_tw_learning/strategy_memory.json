@@ -1,27 +1,27 @@
 	{
   "themeWeights": {
-    "CPO / 光通訊": 2.4,
-    "資料中心電力 / 液冷": 1.35,
-    "ASIC / 矽智財": 1.5,
-    "先進封裝 / CoWoS": -0.97,
-    "PCB / 載板": 0.45,
-    "AI Server / 伺服器": -1.95,
-    "AI Network / Switch": 0.45,
-    "PCB / CCL": 0.45
+    "CPO / 光通訊": 2.78,
+    "資料中心電力 / 液冷": 1.28,
+    "ASIC / 矽智財": 1.42,
+    "先進封裝 / CoWoS": -1.42,
+    "PCB / 載板": 1.43,
+    "AI Server / 伺服器": -2.85,
+    "AI Network / Switch": 1.43,
+    "PCB / CCL": 1.43
   },
   "triggerWeights": {
-    "AAOI": 2.4,
-    "AVGO": 3.3,
-    "NVDA": 2.17,
-    "VRT": 1.35,
-    "GOOGL": 0.97,
-    "TSM": -0.97,
-    "AMD": -2.92,
-    "AMZN": -1.42,
-    "MSFT": 1.42,
-    "SMCI": 0.45,
-    "META": -0.97
+    "AAOI": 2.78,
+    "AVGO": 7.13,
+    "NVDA": 4.06,
+    "VRT": 1.28,
+    "GOOGL": 1.42,
+    "TSM": -1.42,
+    "AMD": -4.27,
+    "AMZN": -1.35,
+    "MSFT": -0.15,
+    "SMCI": -0.07,
+    "META": -1.42
   },
-  "updatedAt": "2026/12/30 18:31:02 TPE",
-  "sampleSize": 28
+  "updatedAt": "2026/12/31 18:31:03 TPE",
+  "sampleSize": 42
 }
